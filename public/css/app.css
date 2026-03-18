@@ -1,0 +1,83 @@
+/* ═══════════════════════════════════════════════════
+   Utensils Showroom — Custom CSS
+   public/css/app.css
+═══════════════════════════════════════════════════ */
+
+/* ── Print Styles ─────────────────────────────── */
+@media print {
+    #sidebar, #topbar, .btn, .no-print { display: none !important; }
+    #main { margin-left: 0 !important; }
+    .card { border: none !important; box-shadow: none !important; }
+}
+
+/* ── Bootstrap overrides ──────────────────────── */
+.badge { font-weight: 500; }
+
+.table > :not(caption) > * > * {
+    padding: .55rem .75rem;
+}
+
+/* ── Sidebar active indicator ─────────────────── */
+#sidebar .nav-link.active {
+    background: rgba(79,142,247,.18) !important;
+    border-left: 3px solid #4f8ef7 !important;
+    color: #fff !important;
+}
+
+/* ── Form controls ────────────────────────────── */
+.form-control:focus, .form-select:focus {
+    border-color: #4f8ef7;
+    box-shadow: 0 0 0 .2rem rgba(79,142,247,.18);
+}
+
+/* ── Card ─────────────────────────────────────── */
+.card { border-radius: 10px; }
+.card-header { padding: .75rem 1.25rem; font-size: .9rem; }
+
+/* ── DataTables ───────────────────────────────── */
+.dataTables_wrapper .dataTables_filter input {
+    border: 1px solid #dee2e6;
+    border-radius: 6px;
+    padding: 4px 10px;
+    margin-left: 6px;
+}
+.dataTables_wrapper .dataTables_length select {
+    border: 1px solid #dee2e6;
+    border-radius: 6px;
+    padding: 4px 8px;
+    margin: 0 4px;
+}
+
+/* ── Toastr overrides ─────────────────────────── */
+#toast-container > .toast {
+    border-radius: 8px;
+    box-shadow: 0 4px 20px rgba(0,0,0,.15);
+    opacity: 1 !important;
+}
+
+/* ── Status colours ───────────────────────────── */
+.bg-success-subtle { background: #d1e7dd !important; }
+.bg-danger-subtle  { background: #f8d7da !important; }
+.bg-warning-subtle { background: #fff3cd !important; }
+.bg-info-subtle    { background: #cff4fc !important; }
+
+/* ── Pagination ───────────────────────────────── */
+.pagination .page-link {
+    border-radius: 6px;
+    margin: 0 2px;
+    border: 1px solid #dee2e6;
+}
+.pagination .page-item.active .page-link {
+    background: #4f8ef7;
+    border-color: #4f8ef7;
+}
+
+/* ── Table sort icons ─────────────────────────── */
+table.dataTable thead th { cursor: pointer; user-select: none; }
+
+/* ── Input group tweaks ───────────────────────── */
+.input-group-text { background: #f8f9fa; border-color: #dee2e6; }
+
+/* ── Low stock row highlight ──────────────────── */
+tr.low-stock-row td { background: #fffbf0 !important; }
+tr.out-stock-row td { background: #fff5f5 !important; }
